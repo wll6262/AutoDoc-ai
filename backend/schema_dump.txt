@@ -1,0 +1,18 @@
+--- Tables ---
+Table: alembic_version
+Table: projects
+Table: users
+Table: tasks
+Table: roles
+Table: user_settings
+Table: todo_items
+
+--- Columns in 'projects' ---
+Column: id | Type: integer | UDT: int4
+Column: owner_id | Type: integer | UDT: int4
+Column: name | Type: character varying | UDT: varchar
+Column: description | Type: text | UDT: text
+Column: start_date | Type: timestamp without time zone | UDT: timestamp
+Column: end_date | Type: timestamp without time zone | UDT: timestamp
+Column: created_at | Type: timestamp without time zone | UDT: timestamp
+Column: updated_at | Type: timestamp without time zone | UDT: timestamp

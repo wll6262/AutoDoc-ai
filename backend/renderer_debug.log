@@ -1,0 +1,122 @@
+Initializing Renderer...
+Using template: D:\antigravity-all\AutoDoc-AI\backend\uploads\style_templates\current_style_template.docx
+Renderer initialized. Loaded 114 style keys.
+--- DUMPING KEYS ---
+Key: 'a5' (Type: <class 'str'>) -> Style: Normal
+Key: 'Normal' (Type: <class 'str'>) -> Style: Normal
+Key: '1' (Type: <class 'str'>) -> Style: Heading 1
+Key: 'Heading 1' (Type: <class 'str'>) -> Style: Heading 1
+Key: '2' (Type: <class 'str'>) -> Style: Heading 2
+Key: 'Heading 2' (Type: <class 'str'>) -> Style: Heading 2
+Key: '3' (Type: <class 'str'>) -> Style: Heading 3
+Key: 'Heading 3' (Type: <class 'str'>) -> Style: Heading 3
+Key: '4' (Type: <class 'str'>) -> Style: Heading 4
+Key: 'Heading 4' (Type: <class 'str'>) -> Style: Heading 4
+Key: '5' (Type: <class 'str'>) -> Style: Heading 5
+Key: 'Heading 5' (Type: <class 'str'>) -> Style: Heading 5
+Key: '6' (Type: <class 'str'>) -> Style: Heading 6
+Key: 'Heading 6' (Type: <class 'str'>) -> Style: Heading 6
+Key: '7' (Type: <class 'str'>) -> Style: Heading 7
+Key: 'Heading 7' (Type: <class 'str'>) -> Style: Heading 7
+Key: '8' (Type: <class 'str'>) -> Style: Heading 8
+Key: 'Heading 8' (Type: <class 'str'>) -> Style: Heading 8
+Key: '9' (Type: <class 'str'>) -> Style: Heading 9
+Key: 'Heading 9' (Type: <class 'str'>) -> Style: Heading 9
+Key: 'a6' (Type: <class 'str'>) -> Style: Default Paragraph Font
+Key: 'Default Paragraph Font' (Type: <class 'str'>) -> Style: Default Paragraph Font
+Key: 'a7' (Type: <class 'str'>) -> Style: Normal Table
+Key: 'Normal Table' (Type: <class 'str'>) -> Style: Normal Table
+Key: 'a8' (Type: <class 'str'>) -> Style: No List
+Key: 'No List' (Type: <class 'str'>) -> Style: No List
+Key: 'a9' (Type: <class 'str'>) -> Style: table of authorities
+Key: 'table of authorities' (Type: <class 'str'>) -> Style: table of authorities
+Key: 'aa' (Type: <class 'str'>) -> Style: toa heading
+Key: 'toa heading' (Type: <class 'str'>) -> Style: toa heading
+Key: 'ab' (Type: <class 'str'>) -> Style: Body Text
+Key: 'Body Text' (Type: <class 'str'>) -> Style: Body Text
+Key: 'TOC3' (Type: <class 'str'>) -> Style: toc 3
+Key: 'toc 3' (Type: <class 'str'>) -> Style: toc 3
+Key: 'ac' (Type: <class 'str'>) -> Style: Footer
+Key: 'Footer' (Type: <class 'str'>) -> Style: Footer
+Key: 'ad' (Type: <class 'str'>) -> Style: Header
+Key: 'Header' (Type: <class 'str'>) -> Style: Header
+Key: 'TOC1' (Type: <class 'str'>) -> Style: toc 1
+Key: 'toc 1' (Type: <class 'str'>) -> Style: toc 1
+Key: 'TOC2' (Type: <class 'str'>) -> Style: toc 2
+Key: 'toc 2' (Type: <class 'str'>) -> Style: toc 2
+Key: 'ae' (Type: <class 'str'>) -> Style: Title
+Key: 'Title' (Type: <class 'str'>) -> Style: Title
+Key: 'af0' (Type: <class 'str'>) -> Style: Body Text First Indent
+Key: 'Body Text First Indent' (Type: <class 'str'>) -> Style: Body Text First Indent
+Key: 'af1' (Type: <class 'str'>) -> Style: Table Grid
+Key: 'Table Grid' (Type: <class 'str'>) -> Style: Table Grid
+Key: 'af2' (Type: <class 'str'>) -> Style: Strong
+Key: 'Strong' (Type: <class 'str'>) -> Style: Strong
+Key: 'my1' (Type: <class 'str'>) -> Style: my标题1
+Key: 'my标题1' (Type: <class 'str'>) -> Style: my标题1
+Key: 'my2' (Type: <class 'str'>) -> Style: my标题2
+Key: 'my标题2' (Type: <class 'str'>) -> Style: my标题2
+Key: 'my3' (Type: <class 'str'>) -> Style: my标题3
+Key: 'my标题3' (Type: <class 'str'>) -> Style: my标题3
+Key: 'q2' (Type: <class 'str'>) -> Style: q标题2
+Key: 'q标题2' (Type: <class 'str'>) -> Style: q标题2
+Key: 'q20' (Type: <class 'str'>) -> Style: q标题2 字符
+Key: 'q标题2 字符' (Type: <class 'str'>) -> Style: q标题2 字符
+Key: '20' (Type: <class 'str'>) -> Style: 标题 2 字符
+Key: '标题 2 字符' (Type: <class 'str'>) -> Style: 标题 2 字符
+Key: 'q1' (Type: <class 'str'>) -> Style: q标题1
+Key: 'q标题1' (Type: <class 'str'>) -> Style: q标题1
+Key: 'q10' (Type: <class 'str'>) -> Style: q标题1 字符
+Key: 'q标题1 字符' (Type: <class 'str'>) -> Style: q标题1 字符
+Key: '10' (Type: <class 'str'>) -> Style: 标题 1 字符
+Key: '标题 1 字符' (Type: <class 'str'>) -> Style: 标题 1 字符
+Key: '30' (Type: <class 'str'>) -> Style: 标题 3 字符
+Key: '标题 3 字符' (Type: <class 'str'>) -> Style: 标题 3 字符
+Key: 'af3' (Type: <class 'str'>) -> Style: 表格
+Key: '表格' (Type: <class 'str'>) -> Style: 表格
+Key: 'af4' (Type: <class 'str'>) -> Style: 表格文本
+Key: '表格文本' (Type: <class 'str'>) -> Style: 表格文本
+Key: '11' (Type: <class 'str'>) -> Style: 表格1
+Key: '表格1' (Type: <class 'str'>) -> Style: 表格1
+Key: '60' (Type: <class 'str'>) -> Style: 标题 6 字符
+Key: '标题 6 字符' (Type: <class 'str'>) -> Style: 标题 6 字符
+Key: 'af5' (Type: <class 'str'>) -> Style: 表格正文
+Key: '表格正文' (Type: <class 'str'>) -> Style: 表格正文
+Key: '40' (Type: <class 'str'>) -> Style: 标题 4 字符
+Key: '标题 4 字符' (Type: <class 'str'>) -> Style: 标题 4 字符
+Key: 'af' (Type: <class 'str'>) -> Style: 标题 字符
+Key: '标题 字符' (Type: <class 'str'>) -> Style: 标题 字符
+Key: '-' (Type: <class 'str'>) -> Style: 封皮-项目名称
+Key: '封皮-项目名称' (Type: <class 'str'>) -> Style: 封皮-项目名称
+Key: '-0' (Type: <class 'str'>) -> Style: 封皮-文档名称
+Key: '封皮-文档名称' (Type: <class 'str'>) -> Style: 封皮-文档名称
+Key: 'af6' (Type: <class 'str'>) -> Style: 目录标题
+Key: '目录标题' (Type: <class 'str'>) -> Style: 目录标题
+Key: 'af7' (Type: <class 'str'>) -> Style: 目录正文
+Key: '目录正文' (Type: <class 'str'>) -> Style: 目录正文
+Key: 'a3' (Type: <class 'str'>) -> Style: 一级标题
+Key: '一级标题' (Type: <class 'str'>) -> Style: 一级标题
+Key: 'a1' (Type: <class 'str'>) -> Style: 二级标题
+Key: '二级标题' (Type: <class 'str'>) -> Style: 二级标题
+Key: 'a' (Type: <class 'str'>) -> Style: 三级标题
+Key: '三级标题' (Type: <class 'str'>) -> Style: 三级标题
+Key: 'a0' (Type: <class 'str'>) -> Style: 四级标题
+Key: '四级标题' (Type: <class 'str'>) -> Style: 四级标题
+Key: 'a2' (Type: <class 'str'>) -> Style: 五级标题
+Key: '五级标题' (Type: <class 'str'>) -> Style: 五级标题
+Key: 'SX' (Type: <class 'str'>) -> Style: SX正文
+Key: 'SX正文' (Type: <class 'str'>) -> Style: SX正文
+Key: 'af8' (Type: <class 'str'>) -> Style: 表题/图题
+Key: '表题/图题' (Type: <class 'str'>) -> Style: 表题/图题
+Key: 'x' (Type: <class 'str'>) -> Style: *正文x
+Key: '*正文x' (Type: <class 'str'>) -> Style: *正文x
+Key: 'a4' (Type: <class 'str'>) -> Style: List Paragraph
+Key: 'List Paragraph' (Type: <class 'str'>) -> Style: List Paragraph
+Key: '-1' (Type: <class 'str'>) -> Style: 封皮-公司名称
+Key: '封皮-公司名称' (Type: <class 'str'>) -> Style: 封皮-公司名称
+Key: 'sx0' (Type: <class 'str'>) -> Style: sx表格
+Key: 'sx表格' (Type: <class 'str'>) -> Style: sx表格
+--- END DUMP ---
+FOUND '一级标题' in map!
+Rendering content...
+Success! Document saved to: D:\antigravity-all\AutoDoc-AI\backend\debug_output_chart.docx

@@ -1,0 +1,56 @@
+[2025-12-24 12:39:55.668978] Create Task Payload: todo_in_project_id='583f8473-2162-43d6-9bf6-9db748c56f8c' type=<class 'str'>
+  -> Conversion FAILED
+[2025-12-24 12:40:23.105883] Create Task Payload: todo_in_project_id='583f8473-2162-43d6-9bf6-9db748c56f8c' type=<class 'str'>
+  -> Conversion FAILED
+[2025-12-24 12:43:07.469547] Create Task Payload: todo_in_project_id='583f8473-2162-43d6-9bf6-9db748c56f8c' type=<class 'str'>
+  -> Using PID: 583f8473-2162-43d6-9bf6-9db748c56f8c
+[2025-12-24 12:44:14.520327] Create Task Payload: todo_in_project_id='583f8473-2162-43d6-9bf6-9db748c56f8c' type=<class 'str'>
+  -> Using PID: 583f8473-2162-43d6-9bf6-9db748c56f8c
+[2025-12-24 12:44:22.249526] Create Task Payload: todo_in_project_id='583f8473-2162-43d6-9bf6-9db748c56f8c' type=<class 'str'>
+  -> Using PID: 583f8473-2162-43d6-9bf6-9db748c56f8c
+[2025-12-24 12:46:10.642888] Create Task Payload: todo_in_project_id='583f8473-2162-43d6-9bf6-9db748c56f8c' type=<class 'str'>
+  -> Using PID: 583f8473-2162-43d6-9bf6-9db748c56f8c
+[2025-12-24 12:46:19.580441] Create Task Payload: todo_in_project_id='583f8473-2162-43d6-9bf6-9db748c56f8c' type=<class 'str'>
+  -> Using PID: 583f8473-2162-43d6-9bf6-9db748c56f8c
+[2025-12-24 12:46:49.442512] Create Task Payload: todo_in_project_id='87b23bd8-0b55-4a0f-a5e1-87594d05c785' type=<class 'str'>
+  -> Using PID: 87b23bd8-0b55-4a0f-a5e1-87594d05c785
+[2025-12-24 13:37:44.909754] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2025-12-24 13:37:47.034703] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2025-12-24 13:37:49.244756] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2025-12-24 13:37:51.576757] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2025-12-24 13:37:53.589941] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2025-12-24 13:37:55.881937] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2025-12-24 13:37:58.934827] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2025-12-24 13:38:31.098334] Create Task Payload: todo_in_project_id='7225b3fd-c5bb-4560-a659-c7a162fe0a19' type=<class 'str'>
+  -> Using PID: 7225b3fd-c5bb-4560-a659-c7a162fe0a19
+[2025-12-24 13:38:37.366826] Create Task Payload: todo_in_project_id='e3b72254-d2a8-48c6-a7ff-6f79d3d3d3ce' type=<class 'str'>
+  -> Using PID: e3b72254-d2a8-48c6-a7ff-6f79d3d3d3ce
+[2025-12-24 13:38:43.233874] Create Task Payload: todo_in_project_id='e3b72254-d2a8-48c6-a7ff-6f79d3d3d3ce' type=<class 'str'>
+  -> Using PID: e3b72254-d2a8-48c6-a7ff-6f79d3d3d3ce
+[2025-12-24 13:38:48.966582] Create Task Payload: todo_in_project_id='ceaa93d9-a604-451b-81a2-f744d1d285c7' type=<class 'str'>
+  -> Using PID: ceaa93d9-a604-451b-81a2-f744d1d285c7
+[2025-12-24 19:13:29.863489] Create Task Payload: todo_in_project_id='87b23bd8-0b55-4a0f-a5e1-87594d05c785' type=<class 'str'>
+  -> Using PID: 87b23bd8-0b55-4a0f-a5e1-87594d05c785
+[2025-12-25 11:19:15.496906] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2025-12-25 12:36:46.651986] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2025-12-25 12:36:53.648523] Create Task Payload: todo_in_project_id='f25a9d34-38cf-41d2-9955-e61ba50a300f' type=<class 'str'>
+  -> Using PID: f25a9d34-38cf-41d2-9955-e61ba50a300f
+[2025-12-25 17:01:52.820752] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2025-12-25 17:01:58.280304] Create Task Payload: todo_in_project_id='bf2dd673-b5dc-46b7-b2c3-41681f3a7f18' type=<class 'str'>
+  -> Using PID: bf2dd673-b5dc-46b7-b2c3-41681f3a7f18
+[2025-12-25 17:02:03.343991] Create Task Payload: todo_in_project_id='bf2dd673-b5dc-46b7-b2c3-41681f3a7f18' type=<class 'str'>
+  -> Using PID: bf2dd673-b5dc-46b7-b2c3-41681f3a7f18
+[2026-01-07 23:12:27.755487] Create Task Payload: todo_in_project_id=None type=<class 'NoneType'>
+  -> Using PID: None
+[2026-01-07 23:18:45.937617] Create Task Payload: todo_in_project_id='86df1dfb-b563-412b-8e7d-687924d89678' type=<class 'str'>
+  -> Using PID: 86df1dfb-b563-412b-8e7d-687924d89678

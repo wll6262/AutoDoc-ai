@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Project specific
+backend/outputs/temp/
+backend/app/**/__pycache__/
+backend/build/
+backend/dist/
+backend/uploads/structure_templates/current_structure.zip
+
+# Root build artifacts
+*.exe
+*.msi
+*.zip
+*.7z
+
+# Compiled Python files
+*.pyc

@@ -1,0 +1,126 @@
+{
+  "task_1766461746": {
+    "id": "task_1766461746",
+    "project_name": "Project_1",
+    "status": "queued",
+    "progress": 0,
+    "logs": [
+      {
+        "timestamp": 1766461746.1682324,
+        "message": "任务创建成功: Project_1"
+      }
+    ],
+    "created_at": "2025-12-23T11:49:06.167638",
+    "updated_at": "2025-12-23T11:49:06.168236",
+    "phases": [
+      {
+        "name": "1实施方案",
+        "files": [
+          "1实施方案报审表.doc",
+          "2实施方案.docx",
+          "3实施方案评审意见表.docx",
+          "4实施方案评审会议纪要及会签.docx"
+        ],
+        "start_date": "2025-11-01",
+        "end_date": "2025-11-08"
+      },
+      {
+        "name": "2需求调研",
+        "files": [
+          "需求确认表.docx"
+        ],
+        "start_date": "2025-11-09",
+        "end_date": "2025-11-16"
+      },
+      {
+        "name": "3需求规格说明书",
+        "files": [
+          "需求说明文档.docx"
+        ],
+        "start_date": "2025-11-17",
+        "end_date": "2025-11-24"
+      },
+      {
+        "name": "4概要设计说明书定版",
+        "files": [
+          "概要设计说明书（交付用）.doc"
+        ],
+        "start_date": "2025-11-25",
+        "end_date": "2025-12-01"
+      },
+      {
+        "name": "5详细设计说明书定版",
+        "files": [
+          "详细设计说明书（交付用）.docx"
+        ],
+        "start_date": "2025-12-02",
+        "end_date": "2025-12-08"
+      },
+      {
+        "name": "6数据库设计说明书",
+        "files": [
+          "数据库设计说明书 .docx"
+        ],
+        "start_date": "2025-12-09",
+        "end_date": "2025-12-15"
+      },
+      {
+        "name": "7代码编写规范",
+        "files": [
+          "代码编写规范.docx"
+        ],
+        "start_date": "2025-12-16",
+        "end_date": "2025-12-23"
+      }
+    ],
+    "generated_files": []
+  },
+  "task_1766463207": {
+    "id": "task_1766463207",
+    "project_name": "Project_999",
+    "status": "queued",
+    "progress": 0,
+    "logs": [
+      {
+        "timestamp": 1766463207.0613992,
+        "message": "任务创建成功: Project_999"
+      }
+    ],
+    "created_at": "2025-12-23T12:13:27.061367",
+    "updated_at": "2025-12-23T12:13:27.061401",
+    "phases": [],
+    "generated_files": []
+  },
+  "task_1766463241": {
+    "id": "task_1766463241",
+    "project_name": "Project_999",
+    "status": "queued",
+    "progress": 0,
+    "logs": [
+      {
+        "timestamp": 1766463241.3893425,
+        "message": "任务创建成功: Project_999"
+      }
+    ],
+    "created_at": "2025-12-23T12:14:01.389323",
+    "updated_at": "2025-12-23T12:14:01.389344",
+    "phases": [],
+    "generated_files": []
+  },
+  "task_1766463290": {
+    "id": "task_1766463290",
+    "project_name": "Project_999",
+    "status": "queued",
+    "progress": 0,
+    "logs": [
+      {
+        "timestamp": 1766463290.377959,
+        "message": "任务创建成功: Project_999"
+      }
+    ],
+    "created_at": "2025-12-23T12:14:50.377916",
+    "updated_at": "2025-12-23T12:14:50.377961",
+    "phases": [],
+    "generated_files": []
+  }
+}

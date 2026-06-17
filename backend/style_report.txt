@@ -1,0 +1,80 @@
+--- Inspecting: uploads/style_templates/current_style_template.docx ---
+File not found!
+
+==================================================
+
+--- Inspecting: debug_output.docx ---
+Total Styles: 200
+
+[Paragraph Styles]
+ - Name: 'Normal' | ID: '1' | Built-in: True
+ - Name: 'Heading 1' | ID: '3' | Built-in: True
+ - Name: 'Heading 2' | ID: '4' | Built-in: True
+ - Name: 'Heading 3' | ID: '5' | Built-in: True
+ - Name: 'Heading 4' | ID: '6' | Built-in: True
+ - Name: 'Heading 5' | ID: '7' | Built-in: True
+ - Name: 'Heading 6' | ID: '8' | Built-in: True
+ - Name: 'Heading 7' | ID: '9' | Built-in: True
+ - Name: 'Heading 8' | ID: '10' | Built-in: True
+ - Name: 'Heading 9' | ID: '11' | Built-in: True
+ - Name: 'macro' | ID: '2' | Built-in: True
+ - Name: 'List 3' | ID: '12' | Built-in: True
+ - Name: 'List Number 2' | ID: '13' | Built-in: True
+ - Name: 'table of authorities' | ID: '14' | Built-in: True
+ - Name: 'List Number' | ID: '15' | Built-in: True
+ - Name: 'Caption' | ID: '16' | Built-in: True
+ - Name: 'List Bullet' | ID: '17' | Built-in: True
+ - Name: 'toa heading' | ID: '18' | Built-in: True
+ - Name: 'Body Text 3' | ID: '19' | Built-in: True
+ - Name: 'List Bullet 3' | ID: '20' | Built-in: True
+ - Name: 'Body Text' | ID: '21' | Built-in: True
+ - Name: 'List Number 3' | ID: '22' | Built-in: True
+ - Name: 'List 2' | ID: '23' | Built-in: True
+ - Name: 'List Continue' | ID: '24' | Built-in: True
+ - Name: 'List Bullet 2' | ID: '25' | Built-in: True
+ - Name: 'toc 3' | ID: '26' | Built-in: True
+ - Name: 'Footer' | ID: '27' | Built-in: True
+ - Name: 'Header' | ID: '28' | Built-in: True
+ - Name: 'toc 1' | ID: '29' | Built-in: True
+ - Name: 'Subtitle' | ID: '30' | Built-in: True
+ - Name: 'List' | ID: '31' | Built-in: True
+ - Name: 'toc 2' | ID: '32' | Built-in: True
+ - Name: 'Body Text 2' | ID: '33' | Built-in: True
+ - Name: 'List Continue 2' | ID: '34' | Built-in: True
+ - Name: 'List Continue 3' | ID: '35' | Built-in: True
+ - Name: 'Title' | ID: '36' | Built-in: True
+ - Name: 'my标题1' | ID: '140' | Built-in: False
+ - Name: 'my标题2' | ID: '141' | Built-in: False
+ - Name: 'my标题3' | ID: '142' | Built-in: False
+ - Name: 'q标题2' | ID: '143' | Built-in: False
+ - Name: 'q标题1' | ID: '146' | Built-in: False
+ - Name: '表格' | ID: '150' | Built-in: False
+ - Name: '表格1' | ID: '151' | Built-in: False
+ - Name: '表格正文' | ID: '153' | Built-in: False
+ - Name: '封皮-项目名称' | ID: '156' | Built-in: False
+ - Name: '封皮-文档名称' | ID: '157' | Built-in: False
+ - Name: '目录标题' | ID: '158' | Built-in: False
+ - Name: '目录正文' | ID: '159' | Built-in: False
+ - Name: '一级标题' | ID: '160' | Built-in: False
+ - Name: '二级标题' | ID: '161' | Built-in: False
+ - Name: '三级标题' | ID: '162' | Built-in: False
+ - Name: '四级标题' | ID: '163' | Built-in: False
+ - Name: '五级标题' | ID: '164' | Built-in: False
+ - Name: 'SX正文' | ID: '165' | Built-in: False
+ - Name: '表格文本' | ID: '166' | Built-in: False
+ - Name: '表题/图题' | ID: '167' | Built-in: False
+ - Name: 'No Spacing' | ID: '170' | Built-in: True
+ - Name: 'List Paragraph' | ID: '175' | Built-in: True
+ - Name: 'Quote' | ID: '180' | Built-in: True
+ - Name: 'Intense Quote' | ID: '188' | Built-in: True
+ - Name: 'TOC Heading' | ID: '195' | Built-in: False
+ - Name: '*正文x' | ID: '196' | Built-in: False
+ - Name: '封皮-公司名称' | ID: '197' | Built-in: False
+ - Name: 'WPSOffice手动目录 1' | ID: '198' | Built-in: False
+ - Name: 'WPSOffice手动目录 2' | ID: '199' | Built-in: False
+ - Name: 'WPSOffice手动目录 3' | ID: '200' | Built-in: False
+
+[Check Heading 1 Details]
+ - Font Name: None
+ - Font Size: 177800
+ - Color: None

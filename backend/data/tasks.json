@@ -1,0 +1,235 @@
+{
+  "task_1766463648": {
+    "id": "task_1766463648",
+    "project_name": "Project_999",
+    "status": "queued",
+    "progress": 0,
+    "logs": [
+      {
+        "timestamp": 1766463648.313871,
+        "message": "任务创建成功: Project_999"
+      }
+    ],
+    "created_at": "2025-12-23T12:20:48.313820",
+    "updated_at": "2025-12-23T12:20:48.313872",
+    "phases": [],
+    "generated_files": []
+  },
+  "task_1766463917": {
+    "id": "task_1766463917",
+    "project_name": "DebugProject",
+    "status": "queued",
+    "progress": 0,
+    "logs": [
+      {
+        "timestamp": 1766463917.104762,
+        "message": "任务创建成功: DebugProject"
+      }
+    ],
+    "created_at": "2025-12-23T12:25:17.104705",
+    "updated_at": "2025-12-23T12:25:17.104767",
+    "phases": [
+      {
+        "name": "DebugPhase",
+        "files": [
+          "debug_test.docx"
+        ]
+      }
+    ],
+    "generated_files": []
+  },
+  "task_1766463944": {
+    "id": "task_1766463944",
+    "project_name": "DebugProject",
+    "status": "queued",
+    "progress": 0,
+    "logs": [
+      {
+        "timestamp": 1766463944.5610225,
+        "message": "任务创建成功: DebugProject"
+      }
+    ],
+    "created_at": "2025-12-23T12:25:44.560986",
+    "updated_at": "2025-12-23T12:25:44.561024",
+    "phases": [
+      {
+        "name": "DebugPhase",
+        "files": [
+          "debug_test.docx"
+        ]
+      }
+    ],
+    "generated_files": []
+  },
+  "task_1766463973": {
+    "id": "task_1766463973",
+    "project_name": "DebugProject",
+    "status": "failed",
+    "progress": 0,
+    "logs": [
+      {
+        "timestamp": 1766463973.847649,
+        "message": "任务创建成功: DebugProject"
+      },
+      {
+        "timestamp": 1766463973.982897,
+        "message": "正在初始化生成引擎..."
+      },
+      {
+        "timestamp": 1766463974.579149,
+        "message": "生成项目核心摘要..."
+      },
+      {
+        "timestamp": 1766463974.579901,
+        "message": "摘要生成完毕"
+      },
+      {
+        "timestamp": 1766463974.581117,
+        "message": "进入阶段: DebugPhase"
+      },
+      {
+        "timestamp": 1766463974.581964,
+        "message": "开始生成文件: debug_test.docx"
+      },
+      {
+        "timestamp": 1766463974.5824738,
+        "message": "[debug_test] 正在调用 LLM 生成内容..."
+      },
+      {
+        "timestamp": 1766463974.5830636,
+        "message": "[debug_test] 思考上下文: 时间范围: None - None"
+      },
+      {
+        "timestamp": 1766463975.9972534,
+        "message": "[debug_test] LLM 生成失败: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-3-pro is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]"
+      },
+      {
+        "timestamp": 1766463975.9986262,
+        "message": "任务执行出错: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-3-pro is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]"
+      }
+    ],
+    "created_at": "2025-12-23T12:26:13.847617",
+    "updated_at": "2025-12-23T12:26:15.998628",
+    "phases": [
+      {
+        "name": "DebugPhase",
+        "files": [
+          "debug_test.docx"
+        ]
+      }
+    ],
+    "generated_files": []
+  },
+  "task_1766464773": {
+    "id": "task_1766464773",
+    "project_name": "Project_1",
+    "status": "failed",
+    "progress": 0,
+    "logs": [
+      {
+        "timestamp": 1766464773.1042366,
+        "message": "任务创建成功: Project_1"
+      },
+      {
+        "timestamp": 1766464773.1584823,
+        "message": "正在初始化生成引擎..."
+      },
+      {
+        "timestamp": 1766464773.9718173,
+        "message": "生成项目核心摘要..."
+      },
+      {
+        "timestamp": 1766464773.9728851,
+        "message": "摘要生成完毕"
+      },
+      {
+        "timestamp": 1766464773.9739304,
+        "message": "进入阶段: 1实施方案"
+      },
+      {
+        "timestamp": 1766464773.9749324,
+        "message": "开始生成文件: 1实施方案报审表.doc"
+      },
+      {
+        "timestamp": 1766464773.9757073,
+        "message": "[1实施方案报审表.doc] 正在调用 LLM 生成内容..."
+      },
+      {
+        "timestamp": 1766464773.976424,
+        "message": "[1实施方案报审表.doc] 思考上下文: 时间范围: 2025-08-01 - 2025-08-09"
+      },
+      {
+        "timestamp": 1766464774.8431866,
+        "message": "[1实施方案报审表.doc] LLM 生成失败: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-3-pro is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]"
+      },
+      {
+        "timestamp": 1766464774.8457825,
+        "message": "任务执行出错: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-3-pro is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]"
+      }
+    ],
+    "created_at": "2025-12-23T12:39:33.104213",
+    "updated_at": "2025-12-23T12:39:34.845786",
+    "phases": [
+      {
+        "name": "1实施方案",
+        "files": [
+          "1实施方案报审表.doc",
+          "2实施方案.docx",
+          "3实施方案评审意见表.docx",
+          "4实施方案评审会议纪要及会签.docx"
+        ],
+        "start_date": "2025-08-01",
+        "end_date": "2025-08-09"
+      },
+      {
+        "name": "2需求调研",
+        "files": [
+          "需求确认表.docx"
+        ],
+        "start_date": "2025-08-10",
+        "end_date": "2025-08-18"
+      },
+      {
+        "name": "3需求规格说明书",
+        "files": [
+          "需求说明文档.docx"
+        ],
+        "start_date": "2025-08-19",
+        "end_date": "2025-08-27"
+      },
+      {
+        "name": "4概要设计说明书定版",
+        "files": [
+          "概要设计说明书（交付用）.doc"
+        ],
+        "start_date": "2025-08-28",
+        "end_date": "2025-09-05"
+      },
+      {
+        "name": "5详细设计说明书定版",
+        "files": [
+          "详细设计说明书（交付用）.docx"
+        ],
+        "start_date": "2025-09-06",
+        "end_date": "2025-09-14"
+      },
+      {
+        "name": "6数据库设计说明书",
+        "files": [
+          "数据库设计说明书 .docx"
+        ],
+        "start_date": "2025-09-15",
+        "end_date": "2025-09-22"
+      },
+      {
+        "name": "7代码编写规范",
+        "files": [
+          "代码编写规范.docx"
+        ],
+        "start_date": "2025-09-23",
+        "end_date": "2025-10-01"
+      }
+    ],
+    "generated_files": []
+  }
+}

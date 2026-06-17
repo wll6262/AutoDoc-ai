@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\antigravity-all\AutoDoc-AI\backend\debug_reproduce.py", line 19, in <module>
+    renderer = MarkdownToDocxRenderer()
+  File "D:\antigravity-all\AutoDoc-AI\backend\app\services\generator_core.py", line 59, in __init__
+    self.doc = Document()
+               ^^^^^^^^
+UnboundLocalError: cannot access local variable 'Document' where it is not associated with a value

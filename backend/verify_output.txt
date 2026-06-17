@@ -1,0 +1,32 @@
+Inspecting: debug_output_chart.docx
+Found table with 4 rows.
+Cell(0,0) text: 'ID'
+Cell(0,0) Paragraph 0 style: '表格文本' (ID: 36)
+Style '表格文本' exists in document styles.
+Style '表格文本' Type: PARAGRAPH (1) Base: None
+Style ID in Style Object: 36
+Style Properties: Hidden=False, QuickStyle=True, Priority=0
+Style Definition XML: <w:style xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:sl="http://schemas.openxmlformats.org/schemaLibrary/2006/main" xmlns:wpsCustomData="http://www.wps.cn/officeDocument/2013/wpsCustomData" w:type="paragraph" w:customStyle="1" w:styleId="36">
+  <w:name w:val="表格文本"/>
+  <w:qFormat/>
+  <w:uiPriority w:val="0"/>
+  <w:pPr>
+    <w:ind w:left="420"/>
+    <w:jc w:val="center"/>
+  </w:pPr>
+  <w:rPr>
+    <w:rFonts w:hint="eastAsia" w:ascii="Calibri" w:hAnsi="Calibri" w:eastAsia="宋体" w:cs="Times New Roman"/>
+    <w:sz w:val="24"/>
+    <w:lang w:val="en-US" w:eastAsia="zh-CN" w:bidi="ar-SA"/>
+  </w:rPr>
+</w:style>
+
+Raw Paragraph XML: <w:p xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" xmlns:wpsCustomData="http://www.wps.cn/officeDocument/2013/wpsCustomData">
+  <w:pPr>
+    <w:pStyle w:val="36"/>
+  </w:pPr>
+  <w:r>
+    <w:t>ID</w:t>
+  </w:r>
+</w:p>
+

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\antigravity-all\AutoDoc-AI\backend\app\api\endpoints\auth.py", line 50, in register
+    raise HTTPException(
+    ...<2 lines>...
+    )
+fastapi.exceptions.HTTPException: 400: The user with this username already exists in the system.

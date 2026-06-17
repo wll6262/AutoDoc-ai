@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "D:\antigravity-all\AutoDoc-AI\backend\app\api\deps.py", line 18, in get_db
+    yield session
+  File "C:\Users\62624\miniconda3\Lib\site-packages\fastapi\routing.py", line 106, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\62624\miniconda3\Lib\site-packages\fastapi\routing.py", line 430, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\62624\miniconda3\Lib\site-packages\fastapi\routing.py", line 316, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\antigravity-all\AutoDoc-AI\backend\app\api\endpoints\auth.py", line 38, in login_access_token
+    raise HTTPException(status_code=400, detail="Incorrect username or password")
+fastapi.exceptions.HTTPException: 400: Incorrect username or password

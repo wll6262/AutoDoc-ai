@@ -1,0 +1,11 @@
+test_render_table (__main__.TestMarkdownTable.test_render_table) ... --- Test Case 1: Standard Table ---
+--- Test Case 2: Indented Table ---
+--- Test Case 3: Surrounded Indented Table ---
+
+All tests passed!
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.049s
+
+OK

@@ -1,0 +1,8 @@
+{
+    "llm": {
+        "provider": "deepseek",
+        "api_key": "sk-03807ec55e8942c3bfb0cd96c78d0f26",
+        "base_url": null,
+        "model": "deepseek-chat"
+    }
+}
