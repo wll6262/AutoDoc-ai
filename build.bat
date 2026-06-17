@@ -125,6 +125,9 @@ echo [4/4] 创建安装程序...
 set "ISCC_PATH="
 
 :: 查找 Inno Setup 编译器
+if exist "C:\Users\sxl\AppData\Local\Programs\Inno Setup 6\ISCC.exe" set "ISCC_PATH=C:\Users\sxl\AppData\Local\Programs\Inno Setup 6\ISCC.exe"
+if defined ISCC_PATH goto Found
+
 if exist "D:\Program Files (x86)\Inno Setup 6\ISCC.exe" set "ISCC_PATH=D:\Program Files (x86)\Inno Setup 6\ISCC.exe"
 if defined ISCC_PATH goto Found
 
@@ -137,8 +140,8 @@ if defined ISCC_PATH goto Found
 if exist "D:\Program Files\Inno Setup 6\ISCC.exe" set "ISCC_PATH=D:\Program Files\Inno Setup 6\ISCC.exe"
 if defined ISCC_PATH goto Found
 
-where ISCC >nul 2>nul
-if %errorlevel% equ 0 set "ISCC_PATH=ISCC"
+where ISCC.exe >nul 2>nul
+if %errorlevel% equ 0 set "ISCC_PATH=ISCC.exe"
 if defined ISCC_PATH goto Found
 
 echo.
